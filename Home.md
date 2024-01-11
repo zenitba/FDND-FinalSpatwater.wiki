@@ -37,7 +37,9 @@ Ik heb enkele optimalisaties doorgevoerd om de prestaties van de website te verb
   />
 ```
 
-- [ ] Opdelen in Atomic design
+**Opdelen in Atomic design**
+
+
 
 ## 4. Testen🧪 
 
