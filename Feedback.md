@@ -1,4 +1,4 @@
-**Voor de zomervakantie hadden we geen sprintreview, dus stuurden we via Teams een overzicht van wat we in de afgelopen 3 weken hadden gemaakt.**
+**Voor de zomervakantie hadden we geen sprintreview, dus stuurden Thomas via Teams een overzicht van wat we in de afgelopen 3 weken hadden gemaakt.**
 
 <img width="437" alt="Schermafbeelding 2024-01-17 om 11 23 44" src="https://github.com/zenitba/FDND-FinalSpatwater/assets/112856019/953623a5-db57-433e-8157-f65ffbbfecff">
 
