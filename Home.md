@@ -55,10 +55,6 @@ import Brain from "../molecules/Brain.svelte";
 - [ ] Images footer kleiner
 - [ ] Maaike helpen met darkmodes
 
-## Bouwfase 👩🏾‍💻
-
-## Zenit
-
 **Images footer/grot kleiner**
 
 Ik heb enkele optimalisaties doorgevoerd om de prestaties van de website te verbeteren. Concreet heb ik de illustratieafbeelding in de footer verkleind door de breedte en hoogte aan te passen. Daarnaast heb ik een alt-attribuut toegevoegd en een ARIA-label geïmplementeerd. Verder heb ik de hoogte van de footer en de wateranimatie aangepast om de algehele gebruikservaring te verbeteren.
