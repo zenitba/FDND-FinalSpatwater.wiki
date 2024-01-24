@@ -184,6 +184,15 @@ nav li a:focus {
   </script>
 ```
 
+
+
+### Handmatige test
+**Tabben**
+Navbar
 <img width="1440" alt="Schermafbeelding 2024-01-23 om 16 05 08" src="https://github.com/sannevanseeventer/FDND-FinalSpatwater/assets/112856019/483de26a-d393-43e2-851d-3f89eb717bc5">
+
+Hamburger menu
 <img width="116" alt="Schermafbeelding 2024-01-23 om 16 11 37" src="https://github.com/sannevanseeventer/FDND-FinalSpatwater/assets/112856019/5073cf94-6e5f-4271-8e55-8682ed410432">
 
+**Screenreader**
+<img width="1380" alt="Schermafbeelding 2024-01-24 om 11 15 42" src="https://github.com/zenitba/FDND-FinalSpatwater/assets/112856019/c6b64019-a634-4995-8d1d-8a21fb3eb03c">
